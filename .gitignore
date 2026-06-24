@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+iraqi_walle.db
+logs/*
+uploads/images/*
+uploads/predictions/*
+uploads/crops/*
+!logs/.gitkeep
+!uploads/images/.gitkeep
+!uploads/predictions/.gitkeep
+!uploads/crops/.gitkeep
+
